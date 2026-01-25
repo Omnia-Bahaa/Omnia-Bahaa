@@ -2,9 +2,9 @@
 # Hi there! I'm Omnia Bahaa 👋
 
 ### 👩‍💻 About Me:
-- 🚀 I'm currently working on building my first app
-- 📚 I'm currently learning front end
-- ⚡ Fun fact: I'm 18 
+- 🌱 Learning **C++** & **Problem Solving**.
+- 🔍 Passionate about exploring new tech.
+- ⚡ Fun fact: I'm 18.
 
 ### 🛠 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
